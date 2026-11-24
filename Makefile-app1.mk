@@ -71,6 +71,10 @@ SRCS := \
 	$(wildcard $(APP_SRC_PATH1)/trulib/*.c) \
 	$(wildcard $(APP_SRC_PATH1)/trulib/arm/*.c) \
 	$(wildcard $(APP_SRC_PATH1)/trulib/c5soc/*.c) \
+	$(wildcard $(APP_SRC_PATH1)/trulib/usb/*.c) \
+	$(wildcard $(APP_SRC_PATH1)/trulib/usb/synopsys/*.c) \
+	$(wildcard $(APP_SRC_PATH1)/trulib/usb/synopsys/port/*.c) \
+	$(wildcard $(APP_SRC_PATH1)/trulib/usb/dclass/*.c) \
 	$(wildcard $(APP_SRC_PATH1)/CMSIS/Core/Source/*.c) \
 	$(wildcard $(APP_SRC_PATH1)/CMSIS/Device/c5soc/source/*.c) \
 	$(wildcard $(APP_SRC_PATH1)/hwlib/src/hwmgr/*.c) \
@@ -87,6 +91,10 @@ INCS := \
 	-I$(APP_SRC_PATH1) \
 	-I$(APP_SRC_PATH1)/bsp \
 	-I$(APP_SRC_PATH1)/trulib \
+	-I$(APP_SRC_PATH1)/trulib/usb \
+	-I$(APP_SRC_PATH1)/trulib/usb/synopsys \
+	-I$(APP_SRC_PATH1)/trulib/usb/synopsys/port \
+	-I$(APP_SRC_PATH1)/trulib/usb/dclass \
 	-I$(APP_SRC_PATH1)/CMSIS/Core/Include \
 	-I$(APP_SRC_PATH1)/CMSIS/Core/Include/a-profile \
 	-I$(APP_SRC_PATH1)/CMSIS/Device/c5soc/include \
