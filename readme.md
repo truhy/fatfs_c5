@@ -15,13 +15,13 @@ Minimum to build the C sources:
 - GNU C/C++ cross toolchain for ARM processors supporting Cortex-A9
 - newlib library.  This is usually included with the above toolchain
 
-### Using my script to build
+### Build with make
 
-To build the C sources using the script under Windows, you will need a Windows port of GNU make with some shell facilities, a good solution is xPack's Build Tools.
+To build the C sources using the script under Windows, you will need a Windows port of GNU make with some shell facilities, a good solution is xPack Windows Build Tools.
 
-### Using "Eclipse IDE for Embedded C/C++ Developers" to build
+### Build with "Eclipse IDE for Embedded C/C++ Developers"
 
-To build the C sources using Eclipse, you can open with the included project file for Eclipse IDE, but you may need to setup other things first as described in my guide.
+To build the C sources using Eclipse, simply "Open Project from File System..." and browse into the source folder.  You will need to setup other things first as described in my guide.
 
 ### Building the SD card image and U-Boot sources
 
@@ -39,3 +39,7 @@ You can find the guide on my website:
 
 - [FatFs module library](http://elm-chan.org/fsw/ff)
 - [Intel SoC FPGA HWLIB](https://github.com/altera-opensource/intel-socfpga-hwlib)
+
+## License
+
+This project contains various open source licences.  My original code is mostly at the root level which is licensed under the terms of the MIT license, but this project includes Third-party components (e.g. CMSIS, FreeRTOS, etc) which I try to keep them within their own folder to separate their license.

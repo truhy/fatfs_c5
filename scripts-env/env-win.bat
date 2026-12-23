@@ -8,10 +8,10 @@ FOR %%i IN ("%~dp0..") DO SET "SCRIPT_PATH=%%~fi"
 SET MAKE_PATH=C:\devtools\xpack-windows-build-tools-4.4.1-3\bin
 SET TOOLCHAIN_PATH=C:\devtools\xpack-arm-none-eabi-gcc-14.2.1-1.1\bin
 SET OPENOCD_PATH=C:\devtools\xpack-openocd-0.12.0-7\bin
+SET CROSS_COMPILE=arm-none-eabi-
 
 :: Application settings
-SET APP_HOME_PATH=%SCRIPT_PATH%
-SET APP_OUT_PATH=.
+SET APP_OUT_PATH=build
 SET APP_SRC_PATH1=source
 SET APP_PROGRAM_NAME1=fatfs_c5
 

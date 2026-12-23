@@ -8,15 +8,15 @@ SCRIPT_PATH="$(dirname "$SCRIPT_PATH")"
 # Tools settings
 TOOLCHAIN_PATH=~/devtools/xpack-arm-none-eabi-gcc-14.2.1-1.1/bin
 OPENOCD_PATH=~/devtools/xpack-openocd-0.12.0-7/bin
+export CROSS_COMPILE=arm-none-eabi-
 
 # Application settings
-export APP_HOME_PATH=$SCRIPT_PATH
-export APP_OUT_PATH=.
+export APP_OUT_PATH=build
 export APP_SRC_PATH1=source
 export APP_PROGRAM_NAME1=fatfs_c5
 
 # U-Boot settings
-export UBOOT_OUT_PATH=~/sw-out
+export UBOOT_OUT_PATH=~/buildtemp
 export UBOOT_ZIP=~/devtools/u-boot-socfpga-socfpga_v2025.07.zip
 export UBOOT_PATCH_FOLDER=u-boot-socfpga-socfpga_v2025.07-patch
 export UBOOT_BSP_GEN_FOLDER=cv_bsp_generator_202301
@@ -50,14 +50,10 @@ export UBOOT_QTS_FOLDER=board/terasic/de10-nano/qts
 #export UBOOT_QTS_FOLDER=board/terasic/de10-standard/qts
 #export UBOOT_QTS_FOLDER=board/terasic/sockit/qts
 export ARCH=arm
-export CROSS_COMPILE=arm-none-eabi-
 
 # SD card image settings
-export SD_OUT_PATH=~/sw-out
+export SD_OUT_PATH=~/buildtemp
 export SD_PROGRAM_NAME=$APP_PROGRAM_NAME1
-
-# Other stuff
-export APP_OUT_FULL_PATH=$(realpath -s "$APP_OUT_PATH")
 
 # Search path settings
 export PATH=$PATH:$SCRIPT_PATH/scripts-env:$SCRIPT_PATH/scripts-linux
